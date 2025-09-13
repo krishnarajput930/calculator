@@ -1,0 +1,42 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    string op;
+    long long int nums1, nums2;
+
+    cout << "Enter op (+, -, *, /, %, ^2, ^3): ";
+    cin >> op;
+
+    cout << "Enter num1 & num2: ";
+    cin >> nums1 >> nums2;
+
+    if (op == "+" ) {
+        cout << nums1 << " + " << nums2 << " = " << nums1 + nums2 << endl;
+    } else if (op == "-") {
+        cout << nums1 << " - " << nums2 << " = " << nums1 - nums2 << endl;
+    } else if (op == "*") {
+        cout << nums1 << " * " << nums2 << " = " << nums1 * nums2 << endl;
+    } else if (op == "/") {
+        if (nums2 != 0)
+            cout << nums1 << " / " << nums2 << " = " << nums1 / nums2 << endl;
+        else
+            cout << "ERROR: Division by zero" << endl;
+    } else if (op == "%") {
+        if (nums2 != 0)
+            cout << nums1 << " % " << nums2 << " = " << nums1 % nums2 << endl;
+        else
+            cout << "ERROR: Division by zero" << endl;
+    } else if (op == "^2") {
+        cout << nums1 << "^2 = " << pow(nums1, 2) << endl;
+        cout << nums2 << "^2 = " << pow(nums2, 2) << endl;
+    } else if (op == "^3") {
+        cout << nums1 << "^3 = " << pow(nums1, 3) << endl;
+        cout << nums2 << "^3 = " << pow(nums2, 3) << endl;
+    } else {
+        cout << "ERROR: Invalid operator" << endl;
+    }
+
+    return 0;
+}
